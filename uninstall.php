@@ -16,8 +16,8 @@ if ( ! get_option( 'tlders_delete_data' ) ) {
 }
 
 global $wpdb;
-$ids = $wpdb->get_col( $wpdb->prepare( "SELECT ID FROM {$wpdb->posts} WHERE post_type = %s", 'tlders_software_deal' ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
-foreach ( $ids as $id ) {
-	wp_delete_post( (int) $id, true );
+$tlders_ids = $wpdb->get_col( $wpdb->prepare( "SELECT ID FROM {$wpdb->posts} WHERE post_type = %s", 'tlders_software_deal' ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+foreach ( $tlders_ids as $tlders_id ) {
+	wp_delete_post( (int) $tlders_id, true );
 }
 delete_option( 'tlders_software_deals' );

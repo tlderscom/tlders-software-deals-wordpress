@@ -3,7 +3,7 @@
  * Plugin Name:       TLDers Software Deals
  * Plugin URI:        https://tlders.com/
  * Description:       SaaS, software, WordPress plugin and theme deals with coupon reveal, lifetime-deal badges and expiry. Shortcode: [tlders_software_deals]
- * Version:           0.2.0
+ * Version:           0.2.1
  * Requires at least: 6.5
  * Requires PHP:      8.0
  * Requires Plugins:  tlders-core
